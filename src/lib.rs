@@ -1,5 +1,7 @@
 //! kconfig — backend-dispatch library.
 #![forbid(unsafe_code)]
+pub mod kconfig;
+
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
