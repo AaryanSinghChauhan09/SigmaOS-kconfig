@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kconfig-maintenance
-description: Maintain SigmaOS-kconfig (system): kconfig component
+description: "Maintain SigmaOS-kconfig (system): kconfig component"
 ---
 
 # SigmaOS-kconfig Maintenance & Parity Skill
