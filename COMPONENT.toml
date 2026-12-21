@@ -7,7 +7,7 @@ description = "kconfig multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-kconfig"]
 depends_on = []
 
 [maturity]
