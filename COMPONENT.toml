@@ -3,7 +3,7 @@ name = "SigmaOS-kconfig"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "kconfig component"
+description = "kconfig multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
