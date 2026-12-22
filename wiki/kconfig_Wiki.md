@@ -4,7 +4,7 @@ kconfig component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-kconfig`
 - **Maturity:** Implemented
 - **Language:** rust
 
